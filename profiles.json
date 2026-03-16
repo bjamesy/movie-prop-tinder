@@ -6,8 +6,8 @@
       "age": 27,
       "location": "Austin, TX",
       "occupation": "Landscape Architect",
-      "photos": ["Sophia_01.HEIC", "Sophia_02.JPEG", "Sophia_03.JPEG", "Sophia_04.JPG"],
-      "bio": "Obsessed with turning concrete jungles into green sanctuaries 🌿 I design parks by day and attempt sourdough recipes by night (emphasis on attempt). Looking for someone who appreciates both muddy boots and candlelit dinners."
+      "photos": ["Sophia_01.JPG", "Sophia_02.JPEG", "Sophia_03.JPEG", "Sophia_04.JPG"],
+      "bio": "Obsessed with turning concrete jungles into green sanctuaries. I design parks by day and attempt sourdough recipes by night. Looking for someone who appreciates both muddy boots and candlelit dinners."
     },
     {
       "id": 2,
@@ -16,7 +16,7 @@
       "location": "Brooklyn, NY",
       "occupation": "Jazz Musician",
       "photos": ["Maya_01.JPG"],
-      "bio": "Saxophonist. Night owl. Strong opinions about coffee. I live for late-night jam sessions and farmers market Sundays. If you can keep up with my schedule and my playlists, we'll get along just fine 🎷"
+      "bio": "Saxophonist. Night owl. Strong opinions about coffee. I live for late-night jam sessions and farmers market Sundays."
     },
     {
       "id": 3,
@@ -25,7 +25,7 @@
       "location": "Denver, CO",
       "occupation": "Ski Instructor",
       "photos": ["Chloe_01.JPG", "Chloe_02.JPG"],
-      "bio": "If you can't find me, I'm probably on a mountain ⛷️ Certified ski instructor, amateur watercolorist, and firm believer that life's better with hot chocolate in hand. Swipe right if you're not afraid of a little cold."
+      "bio": "If you can't find me I'm probably on a mountain. Certified ski instructor, amateur watercolorist, and firm believer that life is better with hot chocolate."
     },
     {
       "id": 4,
@@ -34,7 +34,7 @@
       "location": "Chicago, IL",
       "occupation": "Biomedical Researcher",
       "photos": ["Jane_01.JPG"],
-      "bio": "Scientist by day, home chef by night. I can explain CRISPR and also make a killer biryani — sometimes in the same evening. Seeking someone intellectually curious who doesn't mind dinner conversations that occasionally get nerdy 🔬🍛"
+      "bio": "Scientist by day, home chef by night. I can explain CRISPR and make a killer biryani in the same evening."
     },
     {
       "id": 5,
@@ -43,7 +43,7 @@
       "location": "Miami, FL",
       "occupation": "Yacht Charter Captain",
       "photos": ["Elena_01.JPEG", "Elena_02.JPG", "Elena_03.JPEG", "Elena_04.JPG", "Elena_05.JPG"],
-      "bio": "I've sailed to 22 countries and counting ⚓ Life's too short to stay in the harbor. Looking for a co-adventurer who's spontaneous, sea-friendly, and knows that sunsets are always better on the water."
+      "bio": "I've sailed to 22 countries and counting. Life is too short to stay in the harbor."
     },
     {
       "id": 6,
@@ -52,7 +52,7 @@
       "location": "Portland, OR",
       "occupation": "Tattoo Artist",
       "photos": ["Zoey_01.JPG"],
-      "bio": "I turn skin into canvases and I take my oat milk lattes very seriously ☕🖋️ Bookworm, plant parent (17 and counting), and amateur roller derby skater. Looking for someone real — no performances needed."
+      "bio": "I turn skin into canvases and take my oat milk lattes seriously. Bookworm and plant parent."
     },
     {
       "id": 7,
@@ -61,7 +61,7 @@
       "location": "New Orleans, LA",
       "occupation": "Pastry Chef",
       "photos": ["Isabelle_01.JPG"],
-      "bio": "I speak fluent French and fluent dessert 🥐 I own a small patisserie in the Quarter and I'm proud of every single calorie in it. Seeking someone who values good food, live music, and long walks through chaotic, beautiful neighborhoods."
+      "bio": "I speak fluent French and fluent dessert. I own a small patisserie in the Quarter."
     },
     {
       "id": 8,
@@ -70,7 +70,7 @@
       "location": "Atlanta, GA",
       "occupation": "Documentary Filmmaker",
       "photos": ["Aisha_01.JPG"],
-      "bio": "I tell stories that matter 🎬 Currently working on a doc about urban farming. I'm drawn to people with depth, strong values, and a genuine laugh. Bonus points if you love film festivals and don't mind being filmed occasionally."
+      "bio": "I tell stories that matter. Currently working on a doc about urban farming."
     },
     {
       "id": 9,
@@ -79,7 +79,7 @@
       "location": "Seattle, WA",
       "occupation": "Software Engineer",
       "photos": ["Nora_01.JPG", "Nora_02.JPG", "Nora_03.JPG", "Nora_04.JPG"],
-      "bio": "Yes, I code. No, I won't fix your computer on the first date 😄 I hike every weekend, foster rescue dogs, and I make a mean homemade ramen. Looking for someone grounded, kind, and up for whatever the weekend brings."
+      "bio": "Yes I code. No I won't fix your computer on the first date. I hike every weekend."
     },
     {
       "id": 10,
@@ -88,7 +88,7 @@
       "location": "Los Angeles, CA",
       "occupation": "Stunt Performer",
       "photos": ["Carmen_01.JPG", "Carmen_02.JPG", "Carmen_03.JPG"],
-      "bio": "Professionally fearless 🔥 I've jumped off buildings, crashed cars, and caught on fire — all before lunch. Off set I'm surprisingly low-key: tacos, telenovelas, and long bike rides. Looking for someone who keeps life interesting without the explosion budget."
+      "bio": "Professionally fearless. I've jumped off buildings, crashed cars and caught on fire before lunch."
     },
     {
       "id": 11,
@@ -97,7 +97,7 @@
       "location": "Nashville, TN",
       "occupation": "Veterinary Student",
       "photos": ["Lily_01.JPG"],
-      "bio": "Future animal doctor, current chaos coordinator 🐾 I share my apartment with a three-legged cat named Biscuit and have zero regrets. I'm earnest, a little nerdy, and I give the best bear hugs. Swipe right if you're a dog person (cat people welcome too)."
+      "bio": "Future animal doctor. I share my apartment with a three-legged cat named Biscuit."
     },
     {
       "id": 12,
@@ -106,16 +106,16 @@
       "location": "Boston, MA",
       "occupation": "Civil Rights Attorney",
       "photos": ["Fatima_01.JPG"],
-      "bio": "I argue for a living — but I promise I'm fun at parties 😂 Passionate about justice, obsessed with true crime podcasts, and lowkey competitive at board games. Seeking someone with a backbone, a big heart, and a sense of humor."
+      "bio": "I argue for a living but promise I'm fun at parties. Obsessed with true crime podcasts."
     },
     {
       "id": 13,
       "name": "Jade",
       "age": 27,
       "location": "San Francisco, CA",
-      "occupation": "Urban Beekeeper & Honey Entrepreneur",
+      "occupation": "Urban Beekeeper",
       "photos": ["Jade_01.JPG"],
-      "bio": "I keep 6 hives on rooftops across the city and sell honey at local markets 🍯🐝 Equal parts earthy and ambitious. I love foggy mornings, fermented things, and people who are genuinely passionate about something — anything, really."
+      "bio": "I keep rooftop hives across the city and sell honey at local markets."
     }
   ]
 }
