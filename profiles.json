@@ -69,7 +69,7 @@
       "age": 28,
       "location": "Atlanta, GA",
       "occupation": "Documentary Filmmaker",
-      "photos": ["Aisha_01.JPG"],
+      "photos": ["Aisha_01.JPG", "Aisha_02.JPG", "Aisha_03.JPG"],
       "bio": "I tell stories that matter. Currently working on a doc about urban farming."
     },
     {

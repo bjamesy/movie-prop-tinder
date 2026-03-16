@@ -2,6 +2,7 @@ const container = document.getElementById("card-container");
 
 let profiles = [];
 let currentIndex = 0;
+let photoIndex = 0;
 
 fetch("profiles.json")
   .then(res => res.json())
@@ -15,9 +16,9 @@ fetch("profiles.json")
   });
 
 function showNextCard() {
-  if (profiles.length === 0) return;
 
   const profile = profiles[currentIndex % profiles.length];
+  photoIndex = 0;
 
   const card = document.createElement("div");
   card.className = "card";
@@ -31,7 +32,7 @@ function showNextCard() {
   nopeOverlay.textContent = "NOPE";
 
   const img = document.createElement("img");
-  img.src = profile.images[0];
+  img.src = profile.images[photoIndex];
 
   const info = document.createElement("div");
   info.className = "profile-info";
@@ -58,6 +59,7 @@ function showNextCard() {
   });
 
   card.addEventListener("touchmove", e => {
+
     moveX = e.touches[0].clientX - startX;
 
     card.style.transform =
@@ -72,7 +74,23 @@ function showNextCard() {
     }
   });
 
-  card.addEventListener("touchend", () => {
+  card.addEventListener("touchend", e => {
+
+    const tapDistance = Math.abs(moveX);
+
+    if (tapDistance < 10) {
+
+      const tapX = e.changedTouches[0].clientX;
+      const screenMid = window.innerWidth / 2;
+
+      if (tapX > screenMid) {
+        nextPhoto(profile, img);
+      } else {
+        previousPhoto(profile, img);
+      }
+
+      return;
+    }
 
     card.style.transition = "transform 0.3s ease";
 
@@ -88,6 +106,26 @@ function showNextCard() {
 
     moveX = 0;
   });
+}
+
+function nextPhoto(profile, img) {
+  photoIndex++;
+
+  if (photoIndex >= profile.images.length) {
+    photoIndex = profile.images.length - 1;
+  }
+
+  img.src = profile.images[photoIndex];
+}
+
+function previousPhoto(profile, img) {
+  photoIndex--;
+
+  if (photoIndex < 0) {
+    photoIndex = 0;
+  }
+
+  img.src = profile.images[photoIndex];
 }
 
 function swipe(card, choice) {
