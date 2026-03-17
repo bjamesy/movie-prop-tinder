@@ -58,12 +58,12 @@ function showNextCard() {
     card.style.transition = "none";
   });
 
+  // ⭐ MISSING HANDLER — THIS FIXES SWIPING
   card.addEventListener("touchmove", e => {
 
     moveX = e.touches[0].clientX - startX;
 
-    card.style.transform =
-      `translateX(${moveX}px) rotate(${moveX * 0.05}deg)`;
+    card.style.transform = `translateX(${moveX}px) rotate(${moveX * 0.05}deg)`;
 
     if (moveX > 0) {
       yesOverlay.style.opacity = Math.min(moveX / 120, 1);
@@ -72,6 +72,7 @@ function showNextCard() {
       nopeOverlay.style.opacity = Math.min(-moveX / 120, 1);
       yesOverlay.style.opacity = 0;
     }
+
   });
 
   card.addEventListener("touchend", e => {
@@ -95,13 +96,20 @@ function showNextCard() {
     card.style.transition = "transform 0.3s ease";
 
     if (moveX > 120) {
+
+      showMatch(profile);
       swipe(card, "YES");
+
     } else if (moveX < -120) {
+
       swipe(card, "NO");
+
     } else {
+
       card.style.transform = "translateX(0)";
       yesOverlay.style.opacity = 0;
       nopeOverlay.style.opacity = 0;
+
     }
 
     moveX = 0;
@@ -109,6 +117,7 @@ function showNextCard() {
 }
 
 function nextPhoto(profile, img) {
+
   photoIndex++;
 
   if (photoIndex >= profile.images.length) {
@@ -119,6 +128,7 @@ function nextPhoto(profile, img) {
 }
 
 function previousPhoto(profile, img) {
+
   photoIndex--;
 
   if (photoIndex < 0) {
@@ -126,6 +136,24 @@ function previousPhoto(profile, img) {
   }
 
   img.src = profile.images[photoIndex];
+}
+
+function showMatch(profile){
+
+  const matchScreen = document.getElementById("match-screen");
+  const matchPhoto = document.getElementById("match-photo");
+
+  matchPhoto.src = `images/${profile.photos[0]}`;
+
+  matchScreen.classList.remove("hidden");
+
+  document.getElementById("message-btn").onclick = () => {
+    window.location.href = `chat.html?id=${profile.id}`;
+  };
+
+  document.getElementById("continue-btn").onclick = () => {
+    matchScreen.classList.add("hidden");
+  };
 }
 
 function swipe(card, choice) {
@@ -143,7 +171,7 @@ function swipe(card, choice) {
   currentIndex++;
 
   setTimeout(() => {
-    container.innerHTML = "";
+    card.remove();
     showNextCard();
   }, 300);
 }
